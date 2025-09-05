@@ -1,0 +1,26 @@
+Python Libraries:
+requests
+pandas
+boto3
+os
+dotenv
+io
+pyspark
+awsglue
+
+AWS Stack:
+S3
+IAM
+Glue
+VPC
+Lambda
+Athena
+Lake Formation
+RDS
+
+Database:
+PostgreSQL (Amazon RDS)
+
+IDE/GUI Tools:
+DBeaver
+AWS Console
